@@ -20,18 +20,43 @@
 | 10 | **Mark Minervini** | Growth / SEPA / VCP | 220% (1997), 334% (2021) US Investing Championships. |
 | 11 | **Nicolas Darvas** | Box Theory / Momentum | Dancer who made $2M by telegram from hotel rooms. |
 
+## Installation
+
+### Prerequisites
+
+- **Python 3.10 or higher**
+- **Claude CLI** (authenticated) — the tool uses Claude as its LLM backend. Install and authenticate it via:
+  ```bash
+  npm install -g @anthropic-ai/claude-cli
+  claude login
+  ```
+
+### Setup
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/vibeforge1111/desk-of-best-traders.git
+   cd desk-of-best-traders
+   ```
+
+2. **Verify Python version:**
+   ```bash
+   python --version   # Should be 3.10+
+   ```
+
+3. **Test the installation:**
+   ```bash
+   python scripts/desk.py "Is the market trending?"
+   ```
+
+That's it. Zero dependencies — just Python stdlib + Claude CLI.
+
 ## Quick Start
 
 ```bash
-# Prerequisites: Python 3.10+, Claude CLI (authenticated)
-git clone https://github.com/vibeforge1111/desk-of-best-traders.git
-cd desk-of-best-traders
-
 # Ask the desk anything
 python scripts/desk.py "Should I hold my winner or take profits?"
 ```
-
-Zero dependencies. Just Python stdlib + Claude CLI.
 
 ## 6 Modes
 
